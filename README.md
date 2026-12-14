@@ -1,82 +1,32 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="getprodidi — Indie Product Builder" src="./assets/hero-dark.svg" width="100%" />
-  </picture>
-</div>
+## getprodidi
 
-<br />
+Software engineer in Indonesia. I build web products, offline browser tools, and web security utilities.
 
-### Featured Products & Builds
+### Shipped
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://cpnsbisa.com">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-cpnsbisa-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/card-cpnsbisa-light.svg" />
-          <img alt="CPNSbisa! — Live CAT Exam Platform" src="./assets/card-cpnsbisa-dark.svg" width="100%" />
-        </picture>
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://gettools.my.id">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-gettools-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/card-gettools-light.svg" />
-          <img alt="GETtheTOOLS — 628 Offline Browser Tools" src="./assets/card-gettools-dark.svg" width="100%" />
-        </picture>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/getprodidi/websec-analyzer">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-websec-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/card-websec-light.svg" />
-          <img alt="WebSec Analyzer — Security Misconfiguration Auditor" src="./assets/card-websec-dark.svg" width="100%" />
-        </picture>
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/getprodidi/skema-er-designer">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/card-skema-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/card-skema-light.svg" />
-          <img alt="Skema ER Designer — Canvas ER Diagrammer" src="./assets/card-skema-dark.svg" width="100%" />
-        </picture>
-      </a>
-    </td>
-  </tr>
-</table>
+- [cpnsbisa.com](https://cpnsbisa.com)  
+  Free CAT exam platform for Indonesian civil service (CPNS) candidates with 5,450+ questions, KaTeX math formatting, an AI tutor, and QR-verified certificates. Built with Next.js, Go, and SQLite.
 
-<br />
+- [gettools.my.id](https://gettools.my.id) ([repo](https://github.com/getprodidi/GETtheTOOLS))  
+  628 offline, zero-upload browser tools covering PDFs, images, LaTeX, SQLite, Excel, Mermaid, 3D, EPUB, GeoJSON, and OpenPGP.
 
-### More Open-Source Projects
+### Open source
 
-| Project | Focus | Stack |
-| :--- | :--- | :--- |
-| [**sec-dashboard**](https://github.com/getprodidi/sec-dashboard) | Local-first bug bounty & recon finding manager with CVSS v3.1, OWASP WSTG checklists, and Markdown/PDF reports | `TypeScript` · `React` |
-| [**karirtrack**](https://github.com/getprodidi/karirtrack) | Career & application progress tracker built for focused job-search workflows | `TypeScript` |
-| [**veritas-harness**](https://github.com/getprodidi/veritas-harness) | Low-level verification & testing harness | `C++` |
+- [websec-analyzer](https://github.com/getprodidi/websec-analyzer)  
+  Quick security auditor for HTTP headers, CORS, JWT, TLS, and DNS with remediation guidance. Built on Next.js 16 with no external security libraries.
 
-<br />
+- [skema-er-designer](https://github.com/getprodidi/skema-er-designer)  
+  Canvas ER diagram editor with drag-and-drop tables, foreign key relations, undo/redo, and SQL, JSON, and PNG export.
 
-### What I Build With
+- [sec-dashboard](https://github.com/getprodidi/sec-dashboard)  
+  Local-first bug bounty and recon finding manager with CVSS v3.1 scoring, OWASP WSTG checklists, and Markdown/PDF reports.
 
-| Area | Stack |
-| :--- | :--- |
-| **Product & Frontend** | `TypeScript` · `Next.js` · `React` · `Vite` · `Tailwind CSS` · `Zustand` |
-| **Backend & Data** | `Go` · `Node.js` · `Prisma` · `SQLite` · `PostgreSQL` · `Nginx` |
-| **Web Security & Tooling** | `OWASP WSTG` · `HTTP/TLS/CORS/JWT Auditing` · `WebAssembly` · `Linux VPS` |
+- [karirtrack](https://github.com/getprodidi/karirtrack), [veritas-harness](https://github.com/getprodidi/veritas-harness)
+
+### Working with
+
+TypeScript, Next.js, React, Go, SQLite, PostgreSQL, WebAssembly, Nginx, Linux.
 
 ---
 
-<p align="center">
-  <a href="https://cpnsbisa.com"><strong>CPNSbisa</strong></a> &nbsp;·&nbsp;
-  <a href="https://gettools.my.id"><strong>GETtheTOOLS</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/getprodidi?tab=repositories"><strong>All Repositories</strong></a>
-</p>
+<sub>[cpnsbisa.com](https://cpnsbisa.com) · [gettools.my.id](https://gettools.my.id) · [all repositories](https://github.com/getprodidi?tab=repositories)</sub>
