@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="584" height="214" viewBox="0 0 584 214" fill="none">
+  <!-- Card Surface -->
+  <rect x="1" y="1" width="582" height="212" rx="18" fill="#131C19" stroke="#22332D" stroke-width="1.8"/>
+  <!-- Crisp top accent rail -->
+  <rect x="28" y="18" width="42" height="4.5" rx="2.25" fill="#34D399"/>
+
+  <!-- Tag & CTA -->
+  <text x="80" y="24.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#34D399" letter-spacing="0.6">LIVE PRODUCT</text>
+  <text x="556" y="24.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#9AB0A7">cpnsbisa.com ↗</text>
+
+  <!-- Title -->
+  <text x="28" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#F3F7F5" letter-spacing="-0.4">CPNSbisa!</text>
+
+  <!-- 2-Line Description -->
+  <text x="28" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#9AB0A7">Free CAT SKD &amp; SKB exam simulator for Indonesian civil service</text>
+  <text x="28" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#9AB0A7">candidates — 5,450+ Qs, KaTeX math, AI Tutor &amp; QR certificates.</text>
+
+  <!-- Stack Chips -->
+  <g transform="translate(28 162)">
+        <rect x="0" y="0" width="106" height="26" rx="8" fill="#172420" stroke="#22332D" stroke-width="1.2"/>
+        <text x="53" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#9AB0A7">Next.js 15</text>
+      </g>
+    <g transform="translate(142 162)">
+        <rect x="0" y="0" width="66" height="26" rx="8" fill="#172420" stroke="#22332D" stroke-width="1.2"/>
+        <text x="33" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#9AB0A7">Go</text>
+      </g>
+    <g transform="translate(216 162)">
+        <rect x="0" y="0" width="72.4" height="26" rx="8" fill="#172420" stroke="#22332D" stroke-width="1.2"/>
+        <text x="36.2" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#9AB0A7">SQLite</text>
+      </g>
+    <g transform="translate(296.4 162)">
+        <rect x="0" y="0" width="66" height="26" rx="8" fill="#172420" stroke="#22332D" stroke-width="1.2"/>
+        <text x="33" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#9AB0A7">KaTeX</text>
+      </g>
+</svg>
