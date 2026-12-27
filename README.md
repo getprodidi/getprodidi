@@ -12,6 +12,9 @@ Software engineer in Indonesia. I build web products, offline browser tools, and
 
 ### Open source
 
+- [template-portofolio-designer](https://github.com/getprodidi/template-portofolio-designer) ([live demo](https://getprodidi.github.io/template-portofolio-designer/))  
+  Single-file UI/UX designer portfolio template in a pastel sticker style, with a sunrise/sunset light–dark transition, project filtering, case-study modals, and interactive services. Dummy data, editable from one `KONFIG` block.
+
 - [websec-analyzer](https://github.com/getprodidi/websec-analyzer)  
   Quick security auditor for HTTP headers, CORS, JWT, TLS, and DNS with remediation guidance. Built on Next.js 16 with no external security libraries.
 
