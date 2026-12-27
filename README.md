@@ -1,35 +1,29 @@
-## getprodidi
+# Bagus Mega Setiawan
 
-Software engineer in Indonesia. I build web products, offline browser tools, and web security utilities.
+UI/UX Designer and Full-Stack Developer based in Indonesia (WIB, UTC+7). I design and build websites and web apps, with design and development offered as separate services.
 
-### Shipped
+**Portfolio:** [prodidi.cv](https://prodidi.cv) · **Contact:** [inquiry@prodidi.cv](mailto:inquiry@prodidi.cv) · **LinkedIn:** [Bagus Mega Setiawan](https://www.linkedin.com/in/bagus-mega-setiawan-b98b40446/)
 
-- [cpnsbisa.com](https://cpnsbisa.com)  
-  Free CAT exam platform for Indonesian civil service (CPNS) candidates with 5,450+ questions, KaTeX math formatting, an AI tutor, and QR-verified certificates. Built with Next.js, Go, and SQLite.
+Available for new projects. I usually reply within one business day.
 
-- [gettools.my.id](https://gettools.my.id) ([repo](https://github.com/getprodidi/GETtheTOOLS))  
-  628 offline, zero-upload browser tools covering PDFs, images, LaTeX, SQLite, Excel, Mermaid, 3D, EPUB, GeoJSON, and OpenPGP.
+## Services
 
-### Open source
+**UI/UX Design** — UX research and user flows, wireframing, UI design for websites and mobile apps, interactive prototypes, design systems, redesigns and UX audits.
 
-- [template-portofolio-designer](https://github.com/getprodidi/template-portofolio-designer) ([live demo](https://getprodidi.github.io/template-portofolio-designer/))  
-  Single-file UI/UX designer portfolio template in a pastel sticker style, with a sunrise/sunset light–dark transition, project filtering, case-study modals, and interactive services. Dummy data, editable from one `KONFIG` block.
+**Full-Stack Development** — landing pages and company profiles, web apps and dashboards, APIs, backends and databases, deployment, bug fixes and feature development.
 
-- [websec-analyzer](https://github.com/getprodidi/websec-analyzer)  
-  Quick security auditor for HTTP headers, CORS, JWT, TLS, and DNS with remediation guidance. Built on Next.js 16 with no external security libraries.
+## Selected work
 
-- [skema-er-designer](https://github.com/getprodidi/skema-er-designer)  
-  Canvas ER diagram editor with drag-and-drop tables, foreign key relations, undo/redo, and SQL, JSON, and PNG export.
+- [CPNSbisa](https://cpnsbisa.com) — live web app for Indonesian civil-service exam practice. Next.js, Go, SQLite.
+- [GETtheTOOLS](https://gettools.my.id) ([repo](https://github.com/getprodidi/GETtheTOOLS)) — offline, zero-upload browser tools. Frontend and WebAssembly.
+- [Skema ER Designer](https://github.com/getprodidi/skema-er-designer) — interactive ER diagram editor. Vite, React, TypeScript, Zustand.
+- [WebSec Analyzer](https://github.com/getprodidi/websec-analyzer) — web security audit tool for headers, CORS, JWT, TLS and DNS. Next.js.
+- [Sec Dashboard](https://github.com/getprodidi/sec-dashboard) — local-first dashboard for managing security findings. TypeScript, SQLite.
+- [prodidi.cv](https://prodidi.cv) ([repo](https://github.com/getprodidi/prodidi-cv)) — this portfolio, with an animated blueprint identity and a server-side inquiry service.
 
-- [sec-dashboard](https://github.com/getprodidi/sec-dashboard)  
-  Local-first bug bounty and recon finding manager with CVSS v3.1 scoring, OWASP WSTG checklists, and Markdown/PDF reports.
+## Stack
 
-- [karirtrack](https://github.com/getprodidi/karirtrack), [veritas-harness](https://github.com/getprodidi/veritas-harness)
-
-### Working with
-
-TypeScript, Next.js, React, Go, SQLite, PostgreSQL, WebAssembly, Nginx, Linux.
-
----
-
-<sub>[cpnsbisa.com](https://cpnsbisa.com) · [gettools.my.id](https://gettools.my.id) · [all repositories](https://github.com/getprodidi?tab=repositories)</sub>
+- **Design:** Figma, UI/UX design, wireframing, interactive prototyping, design systems
+- **Frontend:** TypeScript, JavaScript, React, Next.js, HTML, CSS, Vite, Zustand, WebAssembly
+- **Backend and database:** Go, API development, Prisma, SQLite, PostgreSQL
+- **Tools and deployment:** Git, GitHub, GitHub Pages, Nginx, Linux
