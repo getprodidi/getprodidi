@@ -17,8 +17,8 @@ Available for new projects. I usually reply within one business day.
 - [CPNSbisa](https://cpnsbisa.com) — live web app for Indonesian civil-service exam practice. Next.js, Go, SQLite.
 - [GETtheTOOLS](https://gettools.my.id) ([repo](https://github.com/getprodidi/GETtheTOOLS)) — offline, zero-upload browser tools. Frontend and WebAssembly.
 - [Skema ER Designer](https://github.com/getprodidi/skema-er-designer) — interactive ER diagram editor. Vite, React, TypeScript, Zustand.
-- [WebSec Analyzer](https://github.com/getprodidi/websec-analyzer) — web security audit tool for headers, CORS, JWT, TLS and DNS. Next.js.
-- [Sec Dashboard](https://github.com/getprodidi/sec-dashboard) — local-first dashboard for managing security findings. TypeScript, SQLite.
+- [Pantul Padel](https://getprodidi.github.io/pantul-padel/) ([repo](https://github.com/getprodidi/pantul-padel)): concept booking page for a padel club in Cipete, with court, day and hour picking plus group cost splitting. HTML, CSS, JavaScript. Concept demo, not a client project.
+- [Susu Mpok Yasmin](https://getprodidi.github.io/susu-mpok-yasmin/) ([repo](https://github.com/getprodidi/susu-mpok-yasmin)): concept product page for a fresh-milk brand with a Betawi story and 3D cartons in the hero. HTML, CSS, JavaScript, Three.js. Concept demo, not a client project.
 - [prodidi.cv](https://prodidi.cv) ([repo](https://github.com/getprodidi/prodidi-cv)) — this portfolio, with an animated blueprint identity and a server-side inquiry service.
 
 ## Stack
